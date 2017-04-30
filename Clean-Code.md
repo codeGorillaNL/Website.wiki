@@ -2,10 +2,11 @@ Code is clean if it can be understood easily – by everyone on the team. Clean 
 _____________________________________
 
 ## General rules
-1. Follow standard conventions (Allman style, 4 spaces not tabs indent, Camel case).
+1. Follow standard conventions (Allman style, 4 spaces no tabs indent, CamelCase).
 2. Keep it simple stupid. Simpler is always better. Reduce complexity as much as possible.
 3. Boy scout rule. Leave the campground cleaner than you found it.
 4. Always find root cause. Always look for the root cause of a problem.
+5. Design patterns. Better to steel perfect code than to design moderate solutions yourself.
 
 ## Design rules
 1. Keep configurable data at high levels and separated.
@@ -48,6 +49,7 @@ _____________________________________
 6. Use as explanation of intent.
 7. Use as clarification of code.
 8. Use as warning of consequences.
+9. Use to generate a manual (Doxygen) automatically.
 
 ## Source code structure
 1. Separate concepts vertically.
@@ -86,3 +88,4 @@ _____________________________________
 4. Needless Complexity.
 5. Needless Repetition.
 6. Opacity. The code is hard to understand.
+7. Redundancy. Do not store data, constants or repeating code structures/solutions in multiple places. 
