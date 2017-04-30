@@ -8,7 +8,7 @@ _____________________________________
 4. Always find root cause. Always look for the root cause of a problem.
 
 ## Design rules
-1. Keep configurable data at high levels.
+1. Keep configurable data at high levels and separated.
 2. Prefer polymorphism to if/else or switch/case.
 3. Separate multi-threading code.
 4. Prevent over-configurability.
